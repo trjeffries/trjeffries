@@ -47,8 +47,3 @@ __[Award Season](https://public.tableau.com/app/profile/tim.jeffries/viz/Awardsv
 <div align="center"><a href="https://public.tableau.com/app/profile/tim.jeffries/viz/AwardsvsBillboard/AwardSeason">
 <img width="736" height="454" alt="image" src="https://github.com/user-attachments/assets/0ec96f39-a978-416a-a7b2-54de2dde679a" /></a></div>
 
----
-
-### Outside of data
-
-__[Watch It When](https://watchitwhen.vercel.app):__ My first vibe coding project, a web app that I made after finally getting bored of keeping all the upcoming film releases I was excited about in my Notes app, italicising the ones I'd booked and having to manually update any release dates. This is now linked to my [Letterboxd](https://letterboxd.com/trjeffries/) watchlist, which also means films are automatically removed once I've reviewed them, and contains booking links (well, searches Google for the Cineworld page, that's as close as I can get it with their site being the way it is). _([GitHub repo link](https://github.com/trjeffries/film_tracker))_
